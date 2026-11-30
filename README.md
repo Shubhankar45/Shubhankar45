@@ -1,289 +1,239 @@
 
-<!-- ═══════════════════════════════════════════════ -->
-<!--           SHUBHANKAR PATEL | AI ENGINEER         -->
-<!-- ═══════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,40:312e81,70:7c3aed,100:06b6d4&text=SHUBHANKAR%20PATEL&fontSize=48&fontColor=ffffff&stroke=8b5cf6&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=ENGINEERING%20THE%20AGE%20OF%20INTELLIGENCE&descSize=14&descAlignY=65"/>
+# Shubhankar Patel
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=%3E_+Python+Developer;%3E_+AI+%26+Machine+Learning+Developer;%3E_+Building+Autonomous+AI+Agents;%3E_+Training+%26+Fine-Tuning+Models;%3E_+Engineering+Intelligent+Automation;%3E_+Exploring+Cloud+%26+DevOps"/>
+### Python Developer · AI/ML Developer · AI Automation
 
-<br/>
+Building intelligent systems, autonomous agents and scalable software.
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-22c55e?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/LOCATION-INDIA-8b5cf6?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-06b6d4?style=flat-square&labelColor=0D1117"/>
-<img src="https://komarev.com/ghpvc/?username=shubhankar45&label=VISITORS&color=7c3aed&style=flat-square"/>
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhankar45)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhankarpatel2004@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-18181B?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/shubhankarpatel45)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_shubh._.018)
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1500&color=818CF8&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;AI+Agents+%26+Intelligent+Automation;Model+Training+%26+Fine-Tuning;Backend+Engineering+%26+Scalable+Systems" alt="Engineering interests"/>
 
 </div>
 
-<br/>
+---
 
-<!-- NEURAL DIVIDER -->
+## About
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
+I'm a Python and AI/ML developer from India, working at the intersection of artificial intelligence, software engineering and automation.
 
-## `01` / SYSTEM INITIALIZATION
+I build intelligent applications, develop AI agents, train and fine-tune machine learning models, and integrate AI into real-world business workflows.
+
+My interests extend beyond model development into building reliable, scalable and production-ready AI systems.
+
+Currently exploring **Cloud Computing, DevOps and MLOps** to bridge the gap between AI development and production deployment.
+
+## Engineering Focus
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="50%" valign="top">
 
-### Hello, World.
+### Artificial Intelligence
 
-I'm a **Python Developer & AI/ML Developer** building intelligent software at the intersection of artificial intelligence, automation and backend engineering.
-
-My focus is on developing AI agents, fine-tuning machine learning models, engineering conversational AI systems and transforming complex business workflows into intelligent automated solutions.
-
-Currently exploring cloud-native infrastructure, DevOps and production-grade AI architectures.
+- Generative AI and LLM applications
+- Agentic AI and tool integration
+- Retrieval-Augmented Generation
+- Prompt and context engineering
+- Conversational AI
 
 </td>
-<td width="38%" align="center">
+<td width="50%" valign="top">
 
-<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+### Machine Learning
 
-<img src="https://img.shields.io/badge/NEURAL_ENGINE-ACTIVE-22d3ee?style=for-the-badge&labelColor=0D1117"/>
+- Model training and fine-tuning
+- Dataset preparation
+- Model evaluation and optimization
+- Natural language processing
+- Regional language models
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Intelligent Automation
+
+- AI-powered workflow automation
+- Autonomous AI agents
+- Business process automation
+- API and third-party integrations
+- Real-time voice agents
+
+</td>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- Python backend development
+- REST API architecture
+- Database design and management
+- Full-stack applications
+- Scalable system architecture
 
 </td>
 </tr>
 </table>
 
-```yaml
-developer:
-  name: Shubhankar Patel
-  location: India
-  primary_language: Python
+## Technology Stack
 
-  domains:
-    - Artificial Intelligence
-    - Machine Learning
-    - Agentic AI
-    - Intelligent Automation
-    - Backend Engineering
+### Languages
 
-  currently_exploring:
-    - Cloud Computing
-    - DevOps
-    - MLOps
-    - Scalable System Design
+<img src="https://skillicons.dev/icons?i=python,js,java,c,html,css&theme=dark" alt="Programming languages"/>
 
-  mission: "Build systems that think, learn and automate."
-```
+### AI & Machine Learning
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
+![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-18181B?style=flat-square&logo=huggingface)
+![LangChain](https://img.shields.io/badge/LangChain-18181B?style=flat-square&logo=langchain)
+![OpenAI](https://img.shields.io/badge/OpenAI-18181B?style=flat-square&logo=openai)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-18181B?style=flat-square&logo=scikitlearn)
+![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas)
+![n8n](https://img.shields.io/badge/n8n-18181B?style=flat-square&logo=n8n)
 
-## `02` / ENGINEERING MODULES
+### Frameworks & Backend
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express,react,nextjs,bootstrap&theme=dark" alt="Frameworks"/>
 
-<h3>01 / Agentic AI</h3>
+### Databases
 
-<img src="https://img.shields.io/badge/AI_AGENTS-8b5cf6?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" alt="Databases"/>
 
-Intelligent agents, tool calling, autonomous workflows and multi-agent architectures.
+### Development Tools
 
-</td>
-<td width="33%" valign="top">
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,figma&theme=dark" alt="Development tools"/>
 
-<h3>02 / Machine Learning</h3>
+### Currently Exploring — Cloud & DevOps
 
-<img src="https://img.shields.io/badge/ML_ENGINE-06b6d4?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,githubactions&theme=dark" alt="Cloud and DevOps"/>
 
-Model training, fine-tuning, evaluation and domain-specific optimization.
+---
 
-</td>
-<td width="33%" valign="top">
+## Selected Areas of Work
 
-<h3>03 / Generative AI</h3>
+### 01 — AI Agents & LLM Applications
 
-<img src="https://img.shields.io/badge/LLM_SYSTEMS-8b5cf6?style=flat-square"/>
+Developing intelligent agents with contextual reasoning, knowledge retrieval, tool execution and automated workflows.
 
-LLM orchestration, RAG pipelines, context management and knowledge-grounded AI.
+`Agentic AI` `LLMs` `RAG` `MCP` `LangChain`
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+### 02 — Speech & Conversational AI
 
-<h3>04 / Voice AI</h3>
+Working on multilingual voice agents, speech recognition, speech synthesis and low-latency conversational systems.
 
-<img src="https://img.shields.io/badge/VOICE_ENGINE-06b6d4?style=flat-square"/>
+`Voice AI` `TTS` `STT` `IndicF5` `NLP`
 
-Real-time conversational agents, multilingual TTS, STT and speech intelligence.
+### 03 — Machine Learning & Fine-Tuning
 
-</td>
-<td valign="top">
+Training and fine-tuning models for domain-specific applications, including regional language and emotion-aware speech generation.
 
-<h3>05 / Automation</h3>
+`PyTorch` `Hugging Face` `Fine-Tuning` `Model Evaluation`
 
-<img src="https://img.shields.io/badge/WORKFLOW_ENGINE-8b5cf6?style=flat-square"/>
+### 04 — Intelligent Business Automation
 
-AI-powered business automation, API integrations and intelligent workflows.
+Integrating AI agents, backend services and automated workflows into real-world business applications.
 
-</td>
-<td valign="top">
+`Python` `n8n` `REST APIs` `CRM` `Automation`
 
-<h3>06 / Infrastructure</h3>
+---
 
-<img src="https://img.shields.io/badge/EXPLORING-06b6d4?style=flat-square"/>
-
-Cloud infrastructure, containerization, CI/CD, DevOps and MLOps.
-
-</td>
-</tr>
-</table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
-
-## `03` / TECHNOLOGY MATRIX
-
-<div align="center">
-
-| Layer | Technology Stack |
-|:---|:---|
-| **Programming** | <img src="https://skillicons.dev/icons?i=python,js,java,c&theme=dark"/> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express&theme=dark"/> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap&theme=dark"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark"/> |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,githubactions&theme=dark"/> |
-| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark"/> |
-
-### Artificial Intelligence Ecosystem
-
-<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/>
-<img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=22d3ee"/>
-<img src="https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
-<img src="https://img.shields.io/badge/MCP-0D1117?style=for-the-badge&logoColor=22d3ee"/>
-<img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Model_Fine_Tuning-0D1117?style=for-the-badge"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
-
-## `04` / INTELLIGENT SYSTEM ARCHITECTURE
+## How I Approach AI Engineering
 
 ```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {
-'primaryColor':'#161B33',
-'primaryTextColor':'#E2E8F0',
-'primaryBorderColor':'#8B5CF6',
-'lineColor':'#22D3EE',
-'secondaryColor':'#0F172A',
-'tertiaryColor':'#020617'
-}}}%%
-
-flowchart TD
-    A["User / Voice / API"] --> B["Intelligence Gateway"]
-    B --> C["LLM Orchestration"]
-
-    C --> D["Agentic AI"]
-    C --> E["RAG Engine"]
-    C --> F["Fine-Tuned Models"]
-
-    D --> G["MCP / Tool Execution"]
-    E --> H["Knowledge Base"]
-    F --> I["Inference Engine"]
-
-    G --> J["Automation Layer"]
-    H --> J
-    I --> J
-
-    J --> K["Intelligent Response"]
-
-    classDef core fill:#312e81,stroke:#a78bfa,color:#fff
-    classDef edge fill:#0e2938,stroke:#22d3ee,color:#fff
-
-    class B,C,J core
-    class A,K edge
+flowchart LR
+    A[Data] --> B[Model]
+    B --> C[Intelligence]
+    C --> D[Application]
+    D --> E[Deployment]
+    E --> F[Monitoring]
+    F --> B
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
+From data preparation and model development to application integration, deployment and continuous improvement.
 
-## `05` / ACTIVE RESEARCH & DEVELOPMENT
+---
 
-```text
-┌──────────────────────────────────────────────────────┐
-│  ENGINEERING LAB                        STATUS       │
-├──────────────────────────────────────────────────────┤
-│  Autonomous AI Agents                   DEVELOPING   │
-│  LLM & RAG Applications                 DEVELOPING   │
-│  Regional Language Model Fine-Tuning    RESEARCHING  │
-│  Real-Time Conversational Voice AI      DEVELOPING   │
-│  Intelligent Workflow Automation        DEVELOPING   │
-│  Cloud-Native Infrastructure            EXPLORING    │
-│  DevOps & MLOps                         EXPLORING    │
-└──────────────────────────────────────────────────────┘
-```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
-
-## `06` / GITHUB TELEMETRY
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhankar45&show_icons=true&hide_border=true&bg_color=070B14&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=shubhankar45&hide_border=true&background=070B14&stroke=26334A&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhankar45&bg_color=070B14&color=A78BFA&line=22D3EE&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=CONTRIBUTION%20TELEMETRY"/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=shubhankar45&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=shubhankar45&show_icons=true&theme=default&hide_border=true"
+    alt="GitHub statistics"/>
+</picture>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=shubhankar45&theme=github-dark-blue&hide_border=true"/>
+  <img
+    width="49%"
+    src="https://streak-stats.demolab.com?user=shubhankar45&theme=default&hide_border=true"
+    alt="Contribution streak"/>
+</picture>
 
 <br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhankar45&layout=donut&hide_border=true&bg_color=070B14&title_color=A78BFA&text_color=CBD5E1"/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=shubhankar45&theme=github-compact&hide_border=true"/>
+  <img
+    width="98%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=shubhankar45&theme=github-light&hide_border=true"
+    alt="Contribution activity"/>
+</picture>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:8b5cf6,100:22d3ee"/>
+---
 
-## `07` / ESTABLISH CONNECTION
+## Beyond Development
+
+```python
+interests = {
+    "building": [
+        "Intelligent AI Agents",
+        "Production-ready AI Systems",
+        "Scalable Backend Applications"
+    ],
+    "exploring": [
+        "Cloud Architecture",
+        "DevOps & MLOps",
+        "Distributed Systems"
+    ],
+    "philosophy": "Learn continuously. Build intentionally."
+}
+```
+
+---
 
 <div align="center">
 
-<a href="mailto:shubhankarpatel2004@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-070B14?style=for-the-badge&logo=gmail&logoColor=22d3ee"/>
-</a>
+### Let's build something meaningful.
 
-<a href="https://github.com/shubhankar45">
-<img src="https://img.shields.io/badge/GITHUB-070B14?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+Open to collaboration on AI/ML, intelligent automation,
+Python development and emerging technologies.
 
-<a href="https://leetcode.com/shubhankarpatel45">
-<img src="https://img.shields.io/badge/LEETCODE-070B14?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-</a>
+[Get in touch](mailto:shubhankarpatel2004@gmail.com)
 
-<a href="https://instagram.com/_shubh._.018">
-<img src="https://img.shields.io/badge/INSTAGRAM-070B14?style=for-the-badge&logo=instagram&logoColor=A78BFA"/>
-</a>
+<br/>
+
+<sub>Designed with simplicity. Driven by curiosity. Built with purpose.</sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/COLLABORATION-OPEN-22c55e?style=flat-square&labelColor=070B14"/>
-
-**Open to building intelligent systems, solving complex problems and collaborating on meaningful AI projects.**
-
-<br/>
-
-```text
-> Connection established.
-> Intelligence initialized.
-> Ready to build the future.
-```
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Think+in+Systems.;Build+with+Intelligence.;Automate+Complexity.;Never+Stop+Learning."/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:020617,50:312e81,100:06b6d4"/>
+<img src="https://komarev.com/ghpvc/?username=shubhankar45&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views"/>
 
 </div>
