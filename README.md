@@ -1,131 +1,65 @@
 
+<!-- ===================================================== -->
+<!--          SHUBHANKAR PATEL | DEVELOPER PORTFOLIO        -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-# SHUBHANKAR PATEL
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=210&color=0:09090B,50:18182B,100:312E81&text=Shubhankar%20Patel&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Python%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Developer&descSize=17&descAlignY=65" alt="Shubhankar Patel — Python and AI/ML Developer"/>
 
-<img src="https://img.shields.io/badge/PYTHON_DEVELOPER-000000?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python Developer"/>
-<img src="https://img.shields.io/badge/AI%2FML_DEVELOPER-000000?style=for-the-badge&logo=pytorch&logoColor=00FF41" alt="AI/ML Developer"/>
+# Engineering intelligence into real-world systems.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=650&height=65&lines=Building+Intelligent+Systems;AI+Agents+%26+Automation;Machine+Learning+%26+Fine-Tuning;Engineering+the+Future" alt="Building Intelligent Systems"/>
+**Python Developer · AI/ML Developer · Intelligent Automation**
 
-`01010000 01011001 01010100 01001000 01001111 01001110`
+Based in India · Open to collaboration
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/shubhankar45)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:shubhankarpatel2004@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=00FF41)](https://leetcode.com/shubhankarpatel45)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00FF41)](https://instagram.com/_shubh._.018)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhankar45)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=A5B4FC)](mailto:shubhankarpatel2004@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-18181B?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/shubhankarpatel45)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=A5B4FC)](https://instagram.com/_shubh._.018)
+
+<br/>
+
+![Python](https://img.shields.io/badge/Primary_Language-Python-6366F1?style=flat-square&labelColor=18181B)
+![Focus](https://img.shields.io/badge/Focus-Artificial_Intelligence-6366F1?style=flat-square&labelColor=18181B)
+![Location](https://img.shields.io/badge/Location-India-6366F1?style=flat-square&labelColor=18181B)
 
 </div>
 
 ---
 
-## 01 // ABOUT ME
+## 01 &nbsp; / &nbsp; About Me
 
-<img align="right" width="110" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python"/>
+I'm **Shubhankar Patel**, a Python and AI/ML developer passionate about building intelligent, scalable and practical software solutions.
 
-I'm **Shubhankar Patel**, a Python Developer and AI/ML Developer from Odisha, India.
+My work brings together artificial intelligence, machine learning, backend engineering and intelligent automation. I focus on developing AI agents, training and fine-tuning machine learning models, engineering conversational AI systems and integrating AI into real-world business applications.
 
-I work on building intelligent AI systems, autonomous agents, machine learning models, conversational voice agents and automated business solutions.
-
-My interests lie in combining artificial intelligence with software engineering to develop practical, reliable and scalable applications.
-
-Currently, I'm expanding my knowledge of Cloud Computing, DevOps and MLOps.
-
-| Profile | Information |
-| :--- | :--- |
-| Name | Shubhankar Patel |
-| Location | Odisha, India |
-| Primary Language | Python |
-| Specialization | Artificial Intelligence & Machine Learning |
-| Current Focus | AI Agents, Automation & Model Fine-Tuning |
-| Exploring | Cloud Computing, DevOps & MLOps |
-| Email | shubhankarpatel2004@gmail.com |
-| GitHub | @shubhankar45 |
-
----
-
-## 02 // ENGINEERING DOMAINS
+I'm also exploring Cloud Computing, DevOps and MLOps to understand the complete lifecycle of modern AI systems — from development and training to deployment and continuous improvement.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Artificial Intelligence
+**Professional Focus**
 
-- Generative AI
-- Agentic AI
-- Large Language Models
-- Retrieval-Augmented Generation
-- Prompt Engineering
-- MCP and Tool Integration
-
-</td>
-<td width="50%" valign="top">
-
-### 02. Machine Learning
-
-- Model Training
-- Model Fine-Tuning
-- Dataset Engineering
-- Model Evaluation
-- Natural Language Processing
-- Inference Optimization
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03. Conversational AI
-
-- Real-Time Voice Agents
-- Text-to-Speech
-- Speech-to-Text
-- Multilingual AI
-- Regional Language Models
-- Emotion-Aware Speech
+- Python Development
+- Artificial Intelligence
+- Machine Learning
+- Generative & Agentic AI
+- Intelligent Automation
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Intelligent Automation
+**Current Interests**
 
-- Autonomous AI Agents
-- n8n Automation
-- Business Process Automation
-- API Integration
-- Intelligent Workflows
-- CRM Automation
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 05. Software Engineering
-
-- Python Backend Development
-- REST API Development
-- Full Stack Development
-- Database Management
-- Application Architecture
-- System Integration
-
-</td>
-<td width="50%" valign="top">
-
-### 06. Cloud & DevOps
-
-Currently exploring:
-
-- Cloud Infrastructure
-- Docker & Containerization
-- CI/CD Pipelines
-- Linux Server Management
-- MLOps
-- Distributed Systems
+- Model Training & Fine-Tuning
+- Regional Language AI
+- Conversational Voice Agents
+- Cloud & DevOps
+- Production AI Architecture
 
 </td>
 </tr>
@@ -133,173 +67,433 @@ Currently exploring:
 
 ---
 
-## 03 // TECHNOLOGY MATRIX
+## 02 &nbsp; / &nbsp; Engineering Capabilities
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Artificial Intelligence</h3>
+
+![GenAI](https://img.shields.io/badge/Generative_AI-312E81?style=flat-square)
+![Agents](https://img.shields.io/badge/Agentic_AI-312E81?style=flat-square)
+
+Building intelligent applications using large language models, retrieval-augmented generation, tool integration and autonomous AI agents.
+
+**Focus areas**
+
+- LLM applications
+- RAG architecture
+- Prompt engineering
+- Agent orchestration
+- MCP and tool integration
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Machine Learning</h3>
+
+![Training](https://img.shields.io/badge/Model_Training-312E81?style=flat-square)
+![Fine-Tuning](https://img.shields.io/badge/Fine_Tuning-312E81?style=flat-square)
+
+Training, adapting and evaluating machine learning models for domain-specific and real-world applications.
+
+**Focus areas**
+
+- Dataset engineering
+- Model training
+- Model fine-tuning
+- Model evaluation
+- Natural language processing
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Conversational AI</h3>
+
+![Voice](https://img.shields.io/badge/Voice_AI-312E81?style=flat-square)
+![Speech](https://img.shields.io/badge/Speech_Intelligence-312E81?style=flat-square)
+
+Developing natural, multilingual conversational experiences using speech recognition and synthesis technologies.
+
+**Focus areas**
+
+- Real-time voice agents
+- Text-to-speech
+- Speech-to-text
+- Regional language models
+- Emotion-aware speech
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Intelligent Automation</h3>
+
+![Automation](https://img.shields.io/badge/Automation-312E81?style=flat-square)
+![Integration](https://img.shields.io/badge/API_Integration-312E81?style=flat-square)
+
+Connecting artificial intelligence, APIs and business applications to simplify complex operational workflows.
+
+**Focus areas**
+
+- AI-powered workflows
+- n8n automation
+- Business process automation
+- Third-party integrations
+- CRM automation
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Software Engineering</h3>
+
+![Python](https://img.shields.io/badge/Python-312E81?style=flat-square)
+![Backend](https://img.shields.io/badge/Backend_Engineering-312E81?style=flat-square)
+
+Building maintainable software systems, backend services and full-stack business applications.
+
+**Focus areas**
+
+- Python backend development
+- REST API development
+- Database architecture
+- Full-stack development
+- Application integration
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Cloud & DevOps</h3>
+
+![Learning](https://img.shields.io/badge/Currently_Exploring-312E81?style=flat-square)
+
+Expanding my knowledge of modern infrastructure, reliable deployment and production AI operations.
+
+**Learning areas**
+
+- Cloud computing
+- Containerization
+- CI/CD pipelines
+- MLOps
+- Distributed systems
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 &nbsp; / &nbsp; Technology Ecosystem
+
+<div align="center">
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF41)
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FF41)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" title="Java"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="48" height="48" alt="C" title="C"/>
+
+<br/>
+
+Python · JavaScript · Java · C
 
 ### Artificial Intelligence & Machine Learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FF41)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-000000?style=for-the-badge&logo=huggingface&logoColor=00FF41)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=00FF41)
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00FF41)
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FF41)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FF41)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn"/>
+
+<br/>
+
+PyTorch · NumPy · Pandas · Scikit-learn
+
+<br/>
+
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-18181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![LangChain](https://img.shields.io/badge/LangChain-18181B?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-18181B?style=for-the-badge)
+![IndicF5](https://img.shields.io/badge/IndicF5-18181B?style=for-the-badge)
 
 ### AI Agents & Automation
 
-![n8n](https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=00FF41)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-003B00?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-003B00?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-003B00?style=for-the-badge)
-![Fine Tuning](https://img.shields.io/badge/Model_Fine_Tuning-003B00?style=for-the-badge)
-![Voice AI](https://img.shields.io/badge/Voice_AI-003B00?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-18181B?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![LLM](https://img.shields.io/badge/LLM_Applications-18181B?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-18181B?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-18181B?style=for-the-badge)
+![Voice AI](https://img.shields.io/badge/Voice_AI-18181B?style=for-the-badge)
+![Fine-Tuning](https://img.shields.io/badge/Model_Fine_Tuning-18181B?style=for-the-badge)
 
-### Backend & Full Stack
+### Backend & Web Development
 
-![Django](https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=00FF41)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00FF41)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=00FF41)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=00FF41)
-![HTML](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS](https://img.shields.io/badge/CSS3-000000?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=00FF41)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="48" height="48" alt="Django"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"/>
+
+<br/>
+
+Django · Node.js · Express.js · Next.js · HTML · CSS · Bootstrap
 
 ### Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=00FF41)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/>
 
-### Cloud & DevOps — Exploring
+<br/>
 
-![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00FF41)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=00FF41)
-![Nginx](https://img.shields.io/badge/NGINX-000000?style=for-the-badge&logo=nginx&logoColor=00FF41)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=00FF41)
+MongoDB · PostgreSQL · MySQL
 
-### Development Tools
+### Development & Design Tools
 
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
-![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=00FF41)
-![Photoshop](https://img.shields.io/badge/Photoshop-000000?style=for-the-badge)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="48" height="48" alt="Figma"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="48" height="48" alt="Photoshop"/>
 
----
+<br/>
 
-## 04 // PROJECTS & PROFESSIONAL EXPERIENCE
+Git · GitHub · Linux · VS Code · Figma · Photoshop
 
-### Regional Language Speech AI
+### Cloud & DevOps — Currently Exploring
 
-Training and fine-tuning IndicF5 text-to-speech models for Odia and Sambalpuri languages.
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="48" height="48" alt="Kubernetes"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="48" height="48" alt="NGINX"/>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions"/>
 
-Working on regional pronunciation, emotional speech generation, dataset preparation and model evaluation.
+<br/>
 
-**Technologies:** `Python` `PyTorch` `IndicF5` `Hugging Face` `TTS`
-
-### Conversational AI Voice Agents
-
-Developing multilingual AI voice agents with natural conversations, speech recognition, speech synthesis and low-latency responses.
-
-**Technologies:** `LLMs` `STT` `TTS` `Voice AI` `Python`
-
-### Solar Sahayak — Domain-Specific AI Assistant
-
-Developing an AI-powered assistant focused on solar energy knowledge and customer assistance.
-
-**Focus:** `Generative AI` `LangChain` `RAG` `LLM Orchestration`
-
-### Intelligent CRM & Business Automation
-
-Working on CRM applications, automated business workflows, telecalling systems, WhatsApp automation and third-party API integrations.
-
-**Technologies:** `n8n` `MongoDB` `REST APIs` `Automation`
-
-### Full Stack & Backend Development
-
-Developing business applications, administrative dashboards, database systems and backend services.
-
-**Technologies:** `Python` `JavaScript` `MongoDB` `PostgreSQL` `Next.js`
-
----
-
-## 05 // ENGINEERING WORKFLOW
-
-<div align="center">
-
-| Stage | Engineering Process |
-| :---: | :--- |
-| 01 | Data Collection & Preparation |
-| 02 | Model Training & Fine-Tuning |
-| 03 | Evaluation & Optimization |
-| 04 | AI Application Development |
-| 05 | API & Workflow Integration |
-| 06 | Deployment & Monitoring |
-| 07 | Continuous Improvement |
+Cloud Computing · Docker · Kubernetes · NGINX · CI/CD · MLOps
 
 </div>
 
 ---
 
-## 06 // GITHUB ACTIVITY
+## 04 &nbsp; / &nbsp; Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 — Regional Language Speech AI</h3>
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-312E81?style=flat-square)
+
+Training and fine-tuning IndicF5 speech synthesis models for Odia and Sambalpuri regional languages.
+
+Working on authentic regional pronunciation, transcription quality, emotional speech generation and model evaluation.
+
+**Technology**
+
+`Python` `PyTorch` `IndicF5` `Hugging Face` `TTS`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 — Conversational Voice Agents</h3>
+
+![Voice AI](https://img.shields.io/badge/Conversational_AI-312E81?style=flat-square)
+
+Developing multilingual conversational AI agents with speech recognition, natural speech synthesis, contextual responses and low-latency interactions.
+
+**Technology**
+
+`Python` `LLMs` `STT` `TTS` `Voice AI`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 — Solar Sahayak</h3>
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-312E81?style=flat-square)
+
+Developing a domain-specific AI assistant focused on solar energy awareness, customer assistance and intelligent knowledge delivery.
+
+**Engineering focus**
+
+`LLM Orchestration` `RAG` `LangChain` `AI Agents`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 — Intelligent Business Automation</h3>
+
+![Automation](https://img.shields.io/badge/Automation-312E81?style=flat-square)
+
+Developing automated business workflows, CRM integrations, WhatsApp automation and intelligent operational solutions.
+
+**Technology**
+
+`n8n` `REST APIs` `MongoDB` `Automation`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05 — CRM & Business Applications</h3>
+
+![Full Stack](https://img.shields.io/badge/Software_Engineering-312E81?style=flat-square)
+
+Working on customer relationship management platforms, telecalling workflows, administrative dashboards and database-driven business applications.
+
+**Technology**
+
+`JavaScript` `Next.js` `MongoDB` `REST APIs`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06 — AI Infrastructure</h3>
+
+![Exploration](https://img.shields.io/badge/Research_And_Learning-312E81?style=flat-square)
+
+Exploring scalable model deployment, efficient inference, infrastructure management and production-grade AI engineering practices.
+
+**Learning focus**
+
+`Cloud` `Docker` `DevOps` `MLOps`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 &nbsp; / &nbsp; Engineering Approach
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/shubhankar45?tab=repositories)
+```mermaid
+flowchart TD
+    A[Data & Requirements] --> B[Model Development]
+    B --> C[Training & Fine-Tuning]
+    C --> D[Evaluation & Optimization]
+    D --> E[AI Application]
+    E --> F[Integration & Automation]
+    F --> G[Deployment & Monitoring]
+    G --> H[Continuous Improvement]
+    H --> B
 
-[![Contributions](https://img.shields.io/badge/VIEW_CONTRIBUTIONS-003B00?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/shubhankar45)
+    classDef primary fill:#312E81,stroke:#818CF8,color:#FFFFFF
+    classDef secondary fill:#18181B,stroke:#6366F1,color:#FFFFFF
 
-[![Followers](https://img.shields.io/github/followers/shubhankar45?style=for-the-badge&color=003B00&labelColor=000000&logo=github&logoColor=00FF41)](https://github.com/shubhankar45?tab=followers)
+    class B,C,D,E primary
+    class A,F,G,H secondary
+```
+
+**From raw data to intelligent, reliable software systems.**
 
 </div>
 
 ---
 
-## 07 // CURRENTLY EXPLORING
-
-- Advanced Agentic AI Architectures
-- Multi-Agent Systems
-- Production-Grade LLM Applications
-- Efficient Model Inference
-- Advanced Model Fine-Tuning
-- Cloud-Native Infrastructure
-- DevOps and MLOps
-- Scalable System Architecture
-
----
-
-## 08 // CONNECT WITH ME
+## 06 &nbsp; / &nbsp; GitHub Insights
 
 <div align="center">
 
-### Shubhankar Patel
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhankar45&show_icons=true&hide_border=true&bg_color=09090B&title_color=A5B4FC&icon_color=818CF8&text_color=D4D4D8&rank_icon=github" alt="GitHub Statistics"/>
 
-**Python Developer | AI/ML Developer | Intelligent Automation**
+<img width="49%" src="https://streak-stats.demolab.com?user=shubhankar45&hide_border=true&background=09090B&stroke=27272A&ring=818CF8&fire=A5B4FC&currStreakLabel=A5B4FC&sideLabels=D4D4D8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A1AA" alt="GitHub Contribution Streak"/>
 
-Odisha, India
+<br/><br/>
 
-[![Email](https://img.shields.io/badge/SHUBHANKARPATEL2004%40GMAIL.COM-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:shubhankarpatel2004@gmail.com)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhankar45&bg_color=09090B&color=A5B4FC&line=818CF8&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity"/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/shubhankar45)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-000000?style=for-the-badge&logo=leetcode&logoColor=00FF41)](https://leetcode.com/shubhankarpatel45)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=00FF41)](https://instagram.com/_shubh._.018)
+<br/><br/>
 
-Open to collaboration on Artificial Intelligence, Machine Learning, Python Development and Intelligent Automation.
+[![Repositories](https://img.shields.io/badge/Explore_Repositories-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhankar45?tab=repositories)
+[![Contributions](https://img.shields.io/badge/View_Contributions-18181B?style=for-the-badge&logo=github&logoColor=A5B4FC)](https://github.com/shubhankar45)
+
+</div>
 
 ---
 
-`01001001 01001110 01010100 01000101 01001100`
+## 07 &nbsp; / &nbsp; Learning & Research
 
-**Think Beyond Limits. Build with Intelligence.**
+| Research Domain | Current Focus |
+| :--- | :--- |
+| **Agentic AI** | Autonomous agents and multi-agent architectures |
+| **Generative AI** | Production-grade LLM applications and orchestration |
+| **Machine Learning** | Advanced fine-tuning and model optimization |
+| **Speech Intelligence** | Multilingual and regional language speech models |
+| **Cloud Computing** | Scalable infrastructure and deployment |
+| **DevOps** | Containerization and CI/CD pipelines |
+| **MLOps** | Model deployment, monitoring and lifecycle management |
+| **System Design** | Reliable and distributed software architecture |
 
-`01010101 01010101 01010101 01010101`
+---
+
+## 08 &nbsp; / &nbsp; Let's Connect
+
+<div align="center">
+
+<h2>Let's build what's next.</h2>
+
+I'm open to collaborating on artificial intelligence, machine learning, Python development, intelligent automation and innovative software engineering projects.
+
+<br/>
+
+**Shubhankar Patel**
+
+Python Developer & AI/ML Developer
+
+India
+
+<br/>
+
+[![Email](https://img.shields.io/badge/shubhankarpatel2004@gmail.com-312E81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhankarpatel2004@gmail.com)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhankar45)
+[![LeetCode](https://img.shields.io/badge/LeetCode-18181B?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/shubhankarpatel45)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=A5B4FC)](https://instagram.com/_shubh._.018)
+
+<br/><br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=shubhankar45&label=Profile%20Views&color=6366F1&style=flat-square)
+
+<br/>
+
+**Learn continuously. Engineer intelligently. Build with purpose.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:09090B,50:18182B,100:312E81" alt="Portfolio footer"/>
 
 </div>
