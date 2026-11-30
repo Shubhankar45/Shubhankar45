@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/header.svg" width="100%" alt="Shubhankar Patel — Python, AI and ML" />
@@ -14,7 +15,9 @@ Building intelligent systems that solve real-world problems.
 
 ## 01 / About me
 
-I'm a Python and AI/ML developer from India, working at the intersection of artificial intelligence, machine learning, software engineering and automation. I develop AI agents, train and fine-tune models, and build intelligent applications for real-world business workflows.
+I'm a Python and AI/ML developer from India, working at the intersection of artificial intelligence, machine learning, software engineering and automation.
+
+I develop AI agents, train and fine-tune models, and build intelligent applications for real-world business workflows.
 
 I'm currently exploring Cloud Computing, DevOps and MLOps to build more reliable and scalable AI systems.
 
@@ -48,15 +51,25 @@ I'm currently exploring Cloud Computing, DevOps and MLOps to build more reliable
 
 ## 04 / Selected work
 
-**AI agents & knowledge systems** — Developing intelligent assistants and knowledge-grounded applications.
+**AI agents & knowledge systems**
 
-**Regional language AI** — Training and evaluating multilingual and emotion-aware speech models, including Odia and Sambalpuri TTS.
+Developing intelligent assistants and knowledge-grounded applications.
 
-**Conversational voice AI** — Working on natural speech interactions, recognition, synthesis and low-latency responses.
+**Regional language AI**
 
-**Intelligent automation** — Integrating AI, APIs and business workflows to reduce repetitive manual work.
+Training and evaluating multilingual and emotion-aware speech models, including Odia and Sambalpuri TTS.
 
-**Backend & full-stack engineering** — Building applications, database systems and business management workflows.
+**Conversational voice AI**
+
+Working on natural speech interactions, recognition, synthesis and low-latency responses.
+
+**Intelligent automation**
+
+Integrating AI, APIs and business workflows to reduce repetitive manual work.
+
+**Backend & full-stack engineering**
+
+Building applications, database systems and business management workflows.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -75,4 +88,3 @@ Open to collaboration on Python, AI/ML, intelligent automation and software engi
 <img src="assets/footer.svg" width="100%" alt="Learn continuously. Build intelligently." />
 
 </div>
-
